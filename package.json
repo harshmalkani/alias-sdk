@@ -1,0 +1,34 @@
+{
+  "name": "alias-sdk",
+  "version": "1.0.0",
+  "description": "Official JavaScript / TypeScript SDK for alias.live URL shortener",
+  "keywords": ["url-shortener", "alias", "sdk", "short-links"],
+  "author": "Harsh Malkani",
+  "license": "MIT",
+  "homepage": "https://aliasurlshortener.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/harshmalkani/alias-sdk.git"
+  },
+  "type": "module",
+  "main":    "./dist/index.cjs",
+  "module":  "./dist/index.js",
+  "types":   "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import":  "./dist/index.js",
+      "require": "./dist/index.cjs",
+      "types":   "./dist/index.d.ts"
+    }
+  },
+  "files": ["dist", "README.md"],
+  "scripts": {
+    "build": "tsup src/index.ts --format esm,cjs --dts --clean",
+    "dev":   "tsup src/index.ts --format esm,cjs --dts --watch"
+  },
+  "devDependencies": {
+    "tsup":       "^8.0.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": { "node": ">=18" }
+}
