@@ -1,5 +1,5 @@
 {
-  "name": "alias-sdk",
+  "name": "aliaslive-sdk",
   "version": "1.0.0",
   "description": "Official JavaScript / TypeScript SDK for alias.live URL shortener",
   "keywords": ["url-shortener", "alias", "sdk", "short-links"],

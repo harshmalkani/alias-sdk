@@ -5,13 +5,13 @@ Official JavaScript / TypeScript SDK for [alias.live](https://aliasurlshortener.
 ## Install
 
 ```bash
-npm install alias-sdk
+npm install aliaslive-sdk
 ```
 
 ## Quick start
 
 ```ts
-import { AliasClient } from 'alias-sdk';
+import { AliasClient } from 'aliaslive-sdk';
 
 const alias = new AliasClient({ apiKey: 'alias_xxxxxxxxxxxx' });
 
@@ -85,5 +85,5 @@ Generate one at [aliasurlshortener.com/account](https://aliasurlshortener.com/ac
 ## CommonJS
 
 ```js
-const { AliasClient } = require('alias-sdk');
+const { AliasClient } = require('aliaslive-sdk');
 ```

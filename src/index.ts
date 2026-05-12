@@ -3,7 +3,7 @@
  *
  * @example
  * ```ts
- * import { AliasClient } from 'alias-sdk';
+ * import { AliasClient } from 'aliaslive-sdk';
  *
  * const alias = new AliasClient({ apiKey: 'alias_xxxx' });
  *
